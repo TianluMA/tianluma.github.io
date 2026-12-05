@@ -10,7 +10,7 @@ author_profile: true
 ## Research Overview
 
 <div align="justify">
-I use generalized state-space averaging, discrete-time models, and sampled-data models to study how wireless power systems respond to changes in load and coil alignment. I implement controllers on experimental converters to test their predictions. My recent work on moving receivers examines how the geometry and excitation of adjacent transmitting coils affect power delivery.
+My research focuses on advancing the fundamental theory and practical implementation of Wireless Power Transfer (WPT) systems. This includes system modeling, control strategies, coupler design, efficiency optimization, and biomedical applications. The overview below presents a comprehensive visual summary of these key research directions and their interconnections.
 </div>
 
 <div class="carousel-container overview-carousel">
@@ -259,6 +259,10 @@ This research proposes a model predictive control (MPC) strategy for dynamic wir
   <div class="carousel-slide dwpt-slide">
     <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_01.jpg" alt="DWPT MPC Slide 1">
     <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_02.jpg" alt="DWPT MPC Slide 2">
+    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_03.jpg" alt="DWPT MPC Slide 3">
+    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_04.jpg" alt="DWPT MPC Slide 4">
+    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_05.jpg" alt="DWPT MPC Slide 5">
+    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_06.jpg" alt="DWPT MPC Slide 6">
   </div>
   <button class="prev" onclick="moveDWPTSlide(-1)">&#10094;</button>
   <button class="next" onclick="moveDWPTSlide(1)">&#10095;</button>
@@ -333,7 +337,7 @@ window.addEventListener('DOMContentLoaded', () => {
 ## 4. MHz Wireless Power Transfer for Biomedical Applications
 
 <div align="justify">
-I developed a 13.56 MHz GaN wireless power system with multiple transmitting coils and a receiver smaller than 1 cm² to power implantable micro-LEDs for phototherapy studies in mice. My work covered the converter hardware, including a soft-switching Class-D inverter, and FPGA control of the drive channels. A UART interface lets me configure the channels and adjust their timing from a PC.
+This research focuses on MHz-level wireless power transfer (WPT) systems tailored for implantable biomedical devices. By leveraging compact coils, high-frequency operation, and tissue-safe power regulation strategies, these systems support wireless lighting, stimulation, and sensing in untethered microscale platforms such as micro-LEDs. The solution emphasizes miniaturization, efficient coupling through biological tissue, and biocompatible packaging.
 </div>
 
 <div class="carousel-container bio-carousel">
@@ -412,14 +416,6 @@ window.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
-## 5. Mixed-Signal Hardware and Embedded Control
-
-I designed and tested inverters, rectifiers, compensation networks, and sensing circuits for wireless power systems. The control hardware combined high-voltage differential sensing, analog signal conditioning, ADCs and DACs, and high-speed comparators. A DSP coordinated the measurements and control calculations with hardware switching logic.
-
-## 6. Battery Modeling and Charger Simulation
-
-At Jilin University, I modeled lithium batteries with a second-order RC equivalent circuit and identified state-of-charge-dependent parameters from pulse-discharge responses. I studied state-of-charge estimation using open-circuit voltage, ampere-hour integration, and a neural network. I also simulated a boost converter with closed-loop current and voltage control for constant-current and constant-voltage charging.
-
 ## Outlook and Future Work
 
 <div align="justify">
@@ -429,3 +425,4 @@ Our future research will focus on enhancing wireless power transfer technologies
 - Dynamic Wireless Power Transfer 
 - MHz WPT in Biomedical Application
 - AI Technology in WPT
+

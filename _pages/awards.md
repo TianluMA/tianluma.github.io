@@ -5,17 +5,6 @@ permalink: /awards/
 author_profile: true
 ---
 
-## Recent awards
-
-- **Best Paper Award**, IEEE International Zhejiang Power Electronics Conference (ZPEC), August 2026.
-- **Champion (team advisor)**, China Graduate Electronic Design Contest, Hong Kong Region, July 2026.
-- **Champion**, IET Young Professionals Exhibition and Competition, November 2025.
-- **Best Paper Award**, International Conference on Wireless Power Transfer (ICWPT), October 2025.
-- **Silver Award**, 3rd China Postdoctoral Innovation and Entrepreneurship Competition, October 2025.
-- **Third Place**, IEEE PELS Drs. Muhammad Harunur and Fatema Rashid Student Program Hardware Project Demonstrations at ECCE, October 2025.
-- **Outstanding Paper Award**, Symposium on Power Electronics & Electrical Drives (SPEED), April 2025.
-- **Third Prize**, China (Shenzhen) Innovation & Entrepreneurship Competition, October 2024.
-
 ## 🎖️ Honors
 
 [H1] Outstanding Academic Performance Award for Research Degree Students <span style="float:right;"><em>Aug. 2024</em></span>  
@@ -67,9 +56,9 @@ author_profile: true
 [S5] Inovance First-class Scholarship 2018–2019 <span style="float:right;"><em>Dec. 2019</em></span>  
 [S6] National Scholarship for Postgraduates 2018–2019 <span style="float:right;"><em>Dec. 2019</em></span>  
 [S7] 2017 Baosteel Scholarship (Only 5 students at Jilin University) <span style="float:right;"><em>Nov. 2017</em></span>  
-[S8] Suzhou Industrial Park Scholarship (2016) <span style="float:right;"><em>May 2017</em></span>  
+[S8] Suzhou Industrial Park Scholarship <span style="float:right;"><em>May 2017</em></span>  
 [S9] Individual Scholarship 2016–2017 <span style="float:right;"><em>Nov. 2017</em></span>  
 [S10] Individual Scholarship 2014–2015 <span style="float:right;"><em>Dec. 2015</em></span>  
 [S11] National Scholarship 2016–2017 <span style="float:right;"><em>Nov. 2017</em></span>  
 [S12] National Scholarship 2015–2016 <span style="float:right;"><em>Nov. 2016</em></span>  
-[S13] National Scholarship 2014–2015 <span style="float:right;"><em>Nov. 2015</em></span>
+[S13] National Scholarship 2014–2015 <span style="float:right;"><em>Nov. 2015</em></span>  
