@@ -28,9 +28,9 @@ author:
   avatar           : "Profile.jpg"
   name             : "Dr. Tianlu Ma"
   pronouns         : # example: "she/her"  
-  bio              : "Postdoctoral Fellow at Power Electronics"
+  bio              : "Postdoctoral Fellow in power electronics"
   location         : "Hong Kong"
-  employer         : # university
+  employer         : "The Hong Kong Polytechnic University"
   uri              : # URL
   email            : "tianlu.ma@my.cityu.edu.hk" 
 

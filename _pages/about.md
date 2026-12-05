@@ -7,96 +7,39 @@ redirect_from:
   - /about.html
 ---
 
+<div class="academic-profile">
+<p>Tianlu Ma is a <strong>Postdoctoral Fellow at The Hong Kong Polytechnic University</strong>. He received his Ph.D. in Electrical Engineering from City University of Hong Kong in 2024 and was a Visiting Scholar at the University of Cambridge from October 2024 to January 2025.</p>
+<p>He studies how wireless charging systems respond when a receiver moves or its load changes. His work combines converter modeling, magnetic coupler design, and digital control. At PolyU he developed a <strong>13.56 MHz wireless power system</strong> with a compact receiver designed to power implantable micro-LEDs.</p>
+<p>His recent distinctions include Best Paper Awards at ICWPT 2025 and IEEE ZPEC 2026. He serves as Lead Guest Editor of <em>Electronics</em> and as a Young Editorial Board Member of <em>Wireless Power Transfer</em>.</p>
 
-<div style="text-align: justify;">
-<p>
-Tianlu Ma is currently a Postdoctoral Fellow at The Hong Kong Polytechnic University and City University of Hong Kong (PT). He received his Ph.D. in Electrical Engineering from City University of Hong Kong in 2024. During his doctoral studies, he visited the University of Cambridge from 2024 to 2025.
-</p>
-<p>
-His research focuses on wireless power transfer (WPT), including system modeling, control strategies, coupler design, and magnetic material optimization. He has developed a high-frequency (MHz-level) wireless charging system for biomedical applications and built a systematic research framework that integrates theoretical innovation with engineering application.
-</p>
-<p>
-Dr. Ma has authored 19 SCI-indexed journal papers in prestigious journals. He has received numerous awards and honors, including Gold Medal at the 49th International Exhibition of Inventions of Geneva, the First Prize & Best Presentation Award at the IEEE PELS Student Symposium on Power Electronics in Asia (SSPEL-Asia), and the Outstanding Academic Performance Award from City University of Hong Kong.
-</p>
+<h2 id="working-experience">Working Experience</h2>
+<ul class="academic-records">
+  <li><span><strong>Postdoctoral Fellow</strong>, The Hong Kong Polytechnic University</span><em class="record-date">Feb. 2025 – present</em></li>
+</ul>
+
+<h2 id="education-background">Education Background</h2>
+<ul class="academic-records">
+  <li><span><strong>Visiting Scholar</strong>, University of Cambridge<br><small>Supervisor: <a href="https://www.eng.cam.ac.uk/profiles/tl322">Prof. Teng Long</a></small></span><em class="record-date">Oct. 2024 – Jan. 2025</em></li>
+  <li><span><strong>Ph.D. in Electrical Engineering</strong>, City University of Hong Kong<br><small>Supervisor: <a href="https://www.ee.cityu.edu.hk/~chjiang/People.html">Prof. C. Q. Jiang</a></small></span><em class="record-date">Sept. 2021 – Dec. 2024</em></li>
+  <li><span><strong>M.S. in Electrical Engineering</strong>, Xi’an Jiaotong University<br><small>Supervisor: <a href="https://gr.xjtu.edu.cn/web/yuewang">Prof. Yue Wang</a></small></span><em class="record-date">Sept. 2018 – June 2021</em></li>
+  <li><span><strong>B.S. in Electrical Engineering</strong>, Jilin University<br><small>Supervisor: <a href="https://ciee.jlu.edu.cn/info/1155/13767.htm">Prof. Gang Li</a></small></span><em class="record-date">Sept. 2014 – June 2018</em></li>
+</ul>
+
+<h2 id="funding-received">Funding Received</h2>
+<ul class="academic-records">
+  <li><span><strong>Postdoc Matching Fund</strong>, The Hong Kong Polytechnic University<br><small>Approximately HK$372,000</small></span><em class="record-date">July 2025 – present</em></li>
+</ul>
+
+<h2 id="commencement-speech">Commencement Speech</h2>
+<p>On 16 June 2025, Tianlu represented the electrical engineering graduating class at City University of Hong Kong.</p>
+<figure class="academic-video">
+  <iframe src="https://www.youtube.com/embed/7JGy9q7hfo8" title="Tianlu Ma’s Class of 2025 commencement speech" loading="lazy" allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=7JGy9q7hfo8">Watch the commencement speech</a> · City University of Hong Kong</figcaption>
+</figure>
+
+<h2 id="useful-link">Academic Links</h2>
+<ul>
+  <li><a href="https://www.ee.cityu.edu.hk/~chjiang/">Lab for Advanced Power Electronics</a></li>
+  <li><a href="https://scholars.cityu.edu.hk/en/persons/tianlu-ma(938c498f-214b-40fd-807d-9360aa729b20).html">CityUHK Scholars profile</a></li>
+</ul>
 </div>
-
-
-<div style="text-align:center; margin: 2em 0;">
-  <h3>🎓 Commencement Speech by Graduate Representative — Tianlu Ma</h3>
-  <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;border-radius:12px;box-shadow:0 0 10px rgba(0,0,0,0.2);">
-    <iframe 
-      src="https://www.youtube.com/embed/7JGy9q7hfo8"
-      title="Commencement Speech — Tianlu Ma"
-      style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-      allowfullscreen>
-    </iframe>
-  </div>
-  <p style="font-style:italic; color:gray;">Video courtesy of City University of Hong Kong, Class of 2025</p>
-</div>
-
-
-
-
-
-Working Experience  
-======  
----
-- **Postdoctoral Fellow**, The Hong Kong Polytechnic University <span style="float:right;"><em>Feb 2025 – Present</em></span>  
-- **Postdoctoral Fellow**(PT), City University of Hong Kong <span style="float:right;"><em>Feb 2025 – Present</em></span>  
-
-
-
-Education Background  
-======  
----
-
-- **Visiting Scholar**, University of Cambridge <span style="float:right;"><em>Oct 2024 – Jan 2025</em></span>  
-  Supervisor: [Prof. Teng Long](https://www.eng.cam.ac.uk/profiles/tl322)
-- **Ph.D. in Electrical Engineering**, City University of Hong Kong <span style="float:right;"><em>Sep 2021 – Dec 2025</em></span>  
-  Supervisor: [Prof. C. Q. Jiang](https://www.ee.cityu.edu.hk/~chjiang/People.html)
-- **M.Sc. in Electrical Engineering**, Xi'an Jiaotong University <span style="float:right;"><em>Sep 2018 – Jun 2021</em></span>  
-  Supervisor: [Prof. Yue Wang](https://gr.xjtu.edu.cn/web/yuewang)
-- **B.Eng. in Electrical Engineering**, Jilin University <span style="float:right;"><em>Sep 2014 – Jun 2018</em></span>  
-  Supervisor: [Prof. Gang Li](https://ciee.jlu.edu.cn/info/1155/13767.htm)
-
-
-Academic Services
-======  
----
-
-- **Young Editorial Board Member**, *Wireless Power Transfer* (Maximum Academic Press)  
-- **Special Session Chair**, *2025 International Conference on Electrical, Electronic and Networked Energy Systems (EENES 2025)*
-- **Special Session Chair**, *2025 International Conference on Wireless Power Transfer (ICWPT 2025)*
-- Active reviewer for TPEL, TIE, TII, TTE, JESTPE, etc. 
-
-Funding Received
-======  
----
-- **Postdoc Matching Fund**, *The Hong Kong Polytechnic University* (**around 744,000 HKD**), *July 2025 – Now*
-
-
-Research Interests
-======  
----
-
-1. **Theoretical Modeling of Wireless Power Transfer Systems (WPT)**  
-   Developing accurate mathematical models for wireless power transfer systems, including steady-state and dynamic behaviors under different compensation topologies and operating conditions.
-2. **Optimization of Control Strategies for WPT**  
-   Investigating advanced control algorithms for power regulation, frequency tracking, and phase alignment to improve the stability and responsiveness of WPT systems.
-3. **Efficiency Enhancement Techniques in WPT Systems**  
-   Exploring methods to reduce power loss across the entire WPT chain, including soft-switching techniques, impedance matching networks, and system-level co-design approaches.
-4. **Design and Optimization of Couplers and Magnetic Structures**  
-   Designing high-performance magnetic couplers with enhanced coupling coefficients, reduced eddy currents, and optimized magnetic field distribution using novel core materials and coil configurations.
-5. **Development of Dynamic Wireless Power Transfer (DWPT) Systems**  
-   Studying the system architecture, segment coordination, and real-time power adjustment for wireless charging of electric vehicles while in motion.
-6. **MHz-Level Wireless Power Transfer for Biomedical Applications**  
-   Implementing compact, high-frequency WPT systems for implantable medical devices, focusing on safety, miniaturization, and biocompatibility.
-
-
-Useful Link
-===
----
-- [Lab for Advanced Power Electronics](https://www.ee.cityu.edu.hk/~chjiang/)
-- [CityUHK Scholars - Tianlu Ma](https://scholars.cityu.edu.hk/en/persons/tianlu-ma(938c498f-214b-40fd-807d-9360aa729b20).html)
-

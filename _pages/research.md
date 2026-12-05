@@ -5,424 +5,80 @@ permalink: /research/
 author_profile: true
 ---
 
-
-
-## Research Overview
-
-<div align="justify">
-My research focuses on advancing the fundamental theory and practical implementation of Wireless Power Transfer (WPT) systems. This includes system modeling, control strategies, coupler design, efficiency optimization, and biomedical applications. The overview below presents a comprehensive visual summary of these key research directions and their interconnections.
-</div>
-
-<div class="carousel-container overview-carousel">
-  <div class="carousel-slide overview-slide">
-    <img src="/images/research/Overview/Tianlu Ma_Overview_20250311_01.jpg" alt="Research Overview 1">
-    <img src="/images/research/Overview/Tianlu Ma_Overview_20250311_02.jpg" alt="Research Overview 2">
-    <img src="/images/research/Overview/Tianlu Ma_Overview_20250311_03.jpg" alt="Research Overview 3">
+<div class="academic-profile">
+<h2 id="research-overview">Research Overview</h2>
+<p>My work connects circuit models with the design of wireless power hardware. I study how coil geometry, receiver position, and load affect power delivery, then test control strategies on experimental converters. Two applications guide this work: charging a moving receiver and powering a miniature implant.</p>
+<figure class="research-gallery">
+  <div class="research-slides" tabindex="0" aria-label="Wireless power transfer research overview">
+    <img src="/images/research/Overview/Tianlu%20Ma_Overview_20250311_01.jpg" alt="Wireless power transfer research overview, slide 1 of 3" loading="lazy">
+    <img src="/images/research/Overview/Tianlu%20Ma_Overview_20250311_02.jpg" alt="Wireless power transfer research overview, slide 2 of 3" loading="lazy">
+    <img src="/images/research/Overview/Tianlu%20Ma_Overview_20250311_03.jpg" alt="Wireless power transfer research overview, slide 3 of 3" loading="lazy">
   </div>
-  <button class="prev" onclick="moveOverviewSlide(-1)">&#10094;</button>
-  <button class="next" onclick="moveOverviewSlide(1)">&#10095;</button>
-</div>
+  <figcaption><span>Wireless power transfer research overview</span><span class="gallery-controls" hidden><button type="button" data-step="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 3</span><button type="button" data-step="1" aria-label="Next slide">›</button></span></figcaption>
+</figure>
 
-<p style="text-align:right; font-size: 0.9em; color: gray; margin-top: 0.5em;">
-© Tianlu Ma. All rights reserved. Please do not reproduce without permission.
-</p>
-
-<style>
-.overview-carousel {
-  position: relative;
-  max-width: 90%;
-  margin: 1.5em auto;
-  overflow: hidden;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-}
-.overview-slide {
-  display: flex;
-  transition: transform 0.4s ease-in-out;
-}
-.overview-slide img {
-  min-width: 100%;
-  height: auto;
-  display: block;
-}
-.overview-carousel .prev,
-.overview-carousel .next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background-color: rgba(0,0,0,0.5);
-  color: white;
-  font-size: 1.8em;
-  border: none;
-  padding: 0.3em 0.6em;
-  cursor: pointer;
-  z-index: 10;
-}
-.overview-carousel .prev { left: 10px; }
-.overview-carousel .next { right: 10px; }
-</style>
-
-<script>
-let currentOverviewIndex = 0;
-const overviewSlides = document.querySelectorAll('.overview-slide img');
-function showOverviewSlide(index) {
-  const container = document.querySelector('.overview-slide');
-  const total = overviewSlides.length;
-  currentOverviewIndex = (index + total) % total;
-  container.style.transform = `translateX(-${currentOverviewIndex * 100}%)`;
-}
-function moveOverviewSlide(n) {
-  showOverviewSlide(currentOverviewIndex + n);
-}
-window.addEventListener('DOMContentLoaded', () => {
-  showOverviewSlide(currentOverviewIndex);
-});
-</script>
-
-
-
-## 1. Unified Full-load Discrete-time Model
-
-<div align="justify">
-The unified full-load discrete-time (UFDT) model is capable of precisely describing the characteristics of WPT systems under both light and heavy load conditions. It seamlessly incorporates the dual-mode behavior of the secondary-side rectifier operating in continuous conduction mode (CCM) and discontinuous conduction mode (DCM), providing a comprehensive analytical framework for full-range power transfer dynamics.
-</div>
-
-<div class="carousel-container ufdt-carousel">
-  <div class="carousel-slide ufdt-slide">
-    <img src="/images/research/UFDT_Model/Tianlu Ma_UFDT_20250311_01.jpg" alt="UFDT Slide 1">
-    <img src="/images/research/UFDT_Model/Tianlu Ma_UFDT_20250311_02.jpg" alt="UFDT Slide 2">
-    <img src="/images/research/UFDT_Model/Tianlu Ma_UFDT_20250311_03.jpg" alt="UFDT Slide 3">
-    <img src="/images/research/UFDT_Model/Tianlu Ma_UFDT_20250311_04.jpg" alt="UFDT Slide 4">
-    <img src="/images/research/UFDT_Model/Tianlu Ma_UFDT_20250311_05.jpg" alt="UFDT Slide 5">
-    <img src="/images/research/UFDT_Model/Tianlu Ma_UFDT_20250311_06.jpg" alt="UFDT Slide 6">
-    <img src="/images/research/UFDT_Model/Tianlu Ma_UFDT_20250311_07.jpg" alt="UFDT Slide 7">
+<h2 id="biomedical">MHz Wireless Power Transfer for Biomedical Applications</h2>
+<p>I developed a <strong>13.56 MHz GaN wireless power transfer system</strong> with multiple transmitting coils and a receiver smaller than 1 cm². The receiver was designed to power implantable micro-LEDs for phototherapy studies in mice. My work included a soft-switching Class-D inverter and GaN converter hardware using 100 V EPC and 650 V Infineon devices.</p>
+<p>I implemented FPGA control of the drive channels to coordinate their clocks and phases. A PC interface communicates with the controller over UART to configure the system.</p>
+<figure class="research-gallery">
+  <div class="research-slides" tabindex="0" aria-label="Wireless power for implantable micro-LEDs">
+    <img src="/images/research/Biomedical/Tianlu%20Ma_uLEDs_20250311_01.jpg" alt="Wireless power for implantable micro-LEDs, slide 1 of 4" loading="lazy">
+    <img src="/images/research/Biomedical/Tianlu%20Ma_uLEDs_20250311_02.jpg" alt="Wireless power for implantable micro-LEDs, slide 2 of 4" loading="lazy">
+    <img src="/images/research/Biomedical/Tianlu%20Ma_uLEDs_20250311_03.jpg" alt="Wireless power for implantable micro-LEDs, slide 3 of 4" loading="lazy">
+    <img src="/images/research/Biomedical/Tianlu%20Ma_uLEDs_20250311_04.jpg" alt="Wireless power for implantable micro-LEDs, slide 4 of 4" loading="lazy">
   </div>
-  <button class="prev" onclick="moveUFDTSlide(-1)">&#10094;</button>
-  <button class="next" onclick="moveUFDTSlide(1)">&#10095;</button>
-</div>
+  <figcaption><span>Wireless power for implantable micro-LEDs</span><span class="gallery-controls" hidden><button type="button" data-step="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 4</span><button type="button" data-step="1" aria-label="Next slide">›</button></span></figcaption>
+</figure>
 
-<p style="text-align:right; font-size: 0.9em; color: gray; margin-top: 0.5em;">
-© Tianlu Ma. All rights reserved. Please do not reproduce without permission.
-</p>
-
-<style>
-.ufdt-carousel {
-  position: relative;
-  max-width: 90%;
-  margin: 1.5em auto;
-  overflow: hidden;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-}
-.ufdt-slide {
-  display: flex;
-  transition: transform 0.4s ease-in-out;
-}
-.ufdt-slide img {
-  min-width: 100%;
-  height: auto;
-  display: block;
-}
-.ufdt-carousel .prev,
-.ufdt-carousel .next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background-color: rgba(0,0,0,0.5);
-  color: white;
-  font-size: 1.8em;
-  border: none;
-  padding: 0.3em 0.6em;
-  cursor: pointer;
-  z-index: 10;
-}
-.ufdt-carousel .prev { left: 10px; }
-.ufdt-carousel .next { right: 10px; }
-</style>
-
-<script>
-let currentUFDTIndex = 0;
-const ufdtSlides = document.querySelectorAll('.ufdt-slide img');
-function showUFDTSlide(index) {
-  const container = document.querySelector('.ufdt-slide');
-  const total = ufdtSlides.length;
-  currentUFDTIndex = (index + total) % total;
-  container.style.transform = `translateX(-${currentUFDTIndex * 100}%)`;
-}
-function moveUFDTSlide(n) {
-  showUFDTSlide(currentUFDTIndex + n);
-}
-window.addEventListener('DOMContentLoaded', () => {
-  showUFDTSlide(currentUFDTIndex);
-});
-</script>
-
-
-
-
-## 2. Periodic Energy Control
-
-<div align="justify">
-The Periodic Energy Control (PEC) strategy controls the output of the WPT system by regulating the energy injected into the resonant network during each switching cycle. It features fast dynamic response and strong immunity to mutual inductance variation. Moreover, PEC enables full-load Zero Voltage Switching (ZVS), making it a promising solution for efficient and robust WPT operation. However, special attention must be given to the system startup process, which requires separate design to ensure stability and reliability.
-</div>
-
-<div class="carousel-container pec-carousel">
-  <div class="carousel-slide pec-slide">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_01.jpg" alt="PEC Slide 1">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_02.jpg" alt="PEC Slide 2">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_03.jpg" alt="PEC Slide 3">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_04.jpg" alt="PEC Slide 4">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_05.jpg" alt="PEC Slide 5">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_06.jpg" alt="PEC Slide 6">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_07.jpg" alt="PEC Slide 7">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_08.jpg" alt="PEC Slide 8">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_09.jpg" alt="PEC Slide 9">
-    <img src="/images/research/PEC/Tianlu Ma_PEC_20250311_10.jpg" alt="PEC Slide 10">
+<h2 id="discrete-time-model">Unified Full-Load Discrete-Time Model</h2>
+<p>A wireless power receiver’s rectifier can move between continuous and discontinuous conduction as its load changes. I developed a <strong>unified discrete-time model</strong> that captures both modes. My related work uses generalized state-space averaging (GSSA) and sampled-data models to study transients, efficiency, stability, and zero-voltage switching.</p>
+<figure class="research-gallery">
+  <div class="research-slides" tabindex="0" aria-label="Full-load discrete-time modeling">
+    <img src="/images/research/UFDT_Model/Tianlu%20Ma_UFDT_20250311_01.jpg" alt="Full-load discrete-time modeling, slide 1 of 7" loading="lazy">
+    <img src="/images/research/UFDT_Model/Tianlu%20Ma_UFDT_20250311_02.jpg" alt="Full-load discrete-time modeling, slide 2 of 7" loading="lazy">
+    <img src="/images/research/UFDT_Model/Tianlu%20Ma_UFDT_20250311_03.jpg" alt="Full-load discrete-time modeling, slide 3 of 7" loading="lazy">
+    <img src="/images/research/UFDT_Model/Tianlu%20Ma_UFDT_20250311_04.jpg" alt="Full-load discrete-time modeling, slide 4 of 7" loading="lazy">
+    <img src="/images/research/UFDT_Model/Tianlu%20Ma_UFDT_20250311_05.jpg" alt="Full-load discrete-time modeling, slide 5 of 7" loading="lazy">
+    <img src="/images/research/UFDT_Model/Tianlu%20Ma_UFDT_20250311_06.jpg" alt="Full-load discrete-time modeling, slide 6 of 7" loading="lazy">
+    <img src="/images/research/UFDT_Model/Tianlu%20Ma_UFDT_20250311_07.jpg" alt="Full-load discrete-time modeling, slide 7 of 7" loading="lazy">
   </div>
-  <button class="prev" onclick="movePECSlide(-1)">&#10094;</button>
-  <button class="next" onclick="movePECSlide(1)">&#10095;</button>
-</div>
+  <figcaption><span>Full-load discrete-time modeling</span><span class="gallery-controls" hidden><button type="button" data-step="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 7</span><button type="button" data-step="1" aria-label="Next slide">›</button></span></figcaption>
+</figure>
 
-<p style="text-align:right; font-size: 0.9em; color: gray; margin-top: 0.5em;">
-© Tianlu Ma. All rights reserved. Please do not reproduce without permission.
-</p>
-
-<style>
-.pec-carousel {
-  position: relative;
-  max-width: 90%;
-  margin: 1.5em auto;
-  overflow: hidden;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-}
-
-.pec-slide {
-  display: flex;
-  transition: transform 0.4s ease-in-out;
-}
-
-.pec-slide img {
-  min-width: 100%;
-  height: auto;
-  display: block;
-}
-
-.pec-carousel .prev, .pec-carousel .next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background-color: rgba(0,0,0,0.5);
-  color: white;
-  font-size: 1.8em;
-  border: none;
-  padding: 0.3em 0.6em;
-  cursor: pointer;
-  z-index: 10;
-}
-
-.pec-carousel .prev { left: 10px; }
-.pec-carousel .next { right: 10px; }
-</style>
-
-<script>
-let currentPECIndex = 0;
-const pecSlides = document.querySelectorAll('.pec-slide img');
-
-function showPECSlide(index) {
-  const slideContainer = document.querySelector('.pec-slide');
-  const totalSlides = pecSlides.length;
-  if (index >= totalSlides) currentPECIndex = 0;
-  else if (index < 0) currentPECIndex = totalSlides - 1;
-  else currentPECIndex = index;
-
-  slideContainer.style.transform = `translateX(-${currentPECIndex * 100}%)`;
-}
-
-function movePECSlide(n) {
-  showPECSlide(currentPECIndex + n);
-}
-
-window.addEventListener('DOMContentLoaded', () => {
-  showPECSlide(currentPECIndex);
-});
-</script>
-
-
-## 3. Model Predictive Control for Dynamic Wireless Power Transfer
-
-<div align="justify">
-This research proposes a model predictive control (MPC) strategy for dynamic wireless power transfer (DWPT) systems, which enables accurate and responsive power regulation under continuously changing coupling conditions. The controller predicts future system behaviors and optimizes the control actions in real time, ensuring high efficiency, stable power delivery, and robustness to misalignment and movement. It also supports multi-segment coordination and plug-and-play operations.
-</div>
-
-<div class="carousel-container dwpt-carousel">
-  <div class="carousel-slide dwpt-slide">
-    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_01.jpg" alt="DWPT MPC Slide 1">
-    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_02.jpg" alt="DWPT MPC Slide 2">
-    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_03.jpg" alt="DWPT MPC Slide 3">
-    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_04.jpg" alt="DWPT MPC Slide 4">
-    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_05.jpg" alt="DWPT MPC Slide 5">
-    <img src="/images/research/DWPT_MPC/Tianlu Ma_DWPT_MPC_20250311_06.jpg" alt="DWPT MPC Slide 6">
+<h2 id="periodic-energy-control">Periodic Energy Control</h2>
+<p>Periodic energy control regulates the energy injected into a resonant network during each switching cycle. I developed and tested this approach for series–series wireless power systems and extended it to nonisolated DC–DC converters to suppress output overshoot.</p>
+<figure class="research-gallery">
+  <div class="research-slides" tabindex="0" aria-label="Periodic energy control">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_01.jpg" alt="Periodic energy control, slide 1 of 10" loading="lazy">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_02.jpg" alt="Periodic energy control, slide 2 of 10" loading="lazy">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_03.jpg" alt="Periodic energy control, slide 3 of 10" loading="lazy">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_04.jpg" alt="Periodic energy control, slide 4 of 10" loading="lazy">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_05.jpg" alt="Periodic energy control, slide 5 of 10" loading="lazy">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_06.jpg" alt="Periodic energy control, slide 6 of 10" loading="lazy">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_07.jpg" alt="Periodic energy control, slide 7 of 10" loading="lazy">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_08.jpg" alt="Periodic energy control, slide 8 of 10" loading="lazy">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_09.jpg" alt="Periodic energy control, slide 9 of 10" loading="lazy">
+    <img src="/images/research/PEC/Tianlu%20Ma_PEC_20250311_10.jpg" alt="Periodic energy control, slide 10 of 10" loading="lazy">
   </div>
-  <button class="prev" onclick="moveDWPTSlide(-1)">&#10094;</button>
-  <button class="next" onclick="moveDWPTSlide(1)">&#10095;</button>
-</div>
+  <figcaption><span>Periodic energy control</span><span class="gallery-controls" hidden><button type="button" data-step="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 10</span><button type="button" data-step="1" aria-label="Next slide">›</button></span></figcaption>
+</figure>
 
-<p style="text-align:right; font-size: 0.9em; color: gray; margin-top: 0.5em;">
-© Tianlu Ma. All rights reserved. Please do not reproduce without permission.
-</p>
-
-<style>
-.dwpt-carousel {
-  position: relative;
-  max-width: 90%;
-  margin: 1.5em auto;
-  overflow: hidden;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-}
-
-.dwpt-slide {
-  display: flex;
-  transition: transform 0.4s ease-in-out;
-}
-
-.dwpt-slide img {
-  min-width: 100%;
-  height: auto;
-  display: block;
-}
-
-.dwpt-carousel .prev, .dwpt-carousel .next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background-color: rgba(0,0,0,0.5);
-  color: white;
-  font-size: 1.8em;
-  border: none;
-  padding: 0.3em 0.6em;
-  cursor: pointer;
-  z-index: 10;
-}
-
-.dwpt-carousel .prev { left: 10px; }
-.dwpt-carousel .next { right: 10px; }
-</style>
-
-<script>
-let currentDWPTIndex = 0;
-const dwptSlides = document.querySelectorAll('.dwpt-slide img');
-
-function showDWPTSlide(index) {
-  const slideContainer = document.querySelector('.dwpt-slide');
-  const totalSlides = dwptSlides.length;
-  if (index >= totalSlides) currentDWPTIndex = 0;
-  else if (index < 0) currentDWPTIndex = totalSlides - 1;
-  else currentDWPTIndex = index;
-
-  slideContainer.style.transform = `translateX(-${currentDWPTIndex * 100}%)`;
-}
-
-function moveDWPTSlide(n) {
-  showDWPTSlide(currentDWPTIndex + n);
-}
-
-window.addEventListener('DOMContentLoaded', () => {
-  showDWPTSlide(currentDWPTIndex);
-});
-</script>
-
-
-## 4. MHz Wireless Power Transfer for Biomedical Applications
-
-<div align="justify">
-This research focuses on MHz-level wireless power transfer (WPT) systems tailored for implantable biomedical devices. By leveraging compact coils, high-frequency operation, and tissue-safe power regulation strategies, these systems support wireless lighting, stimulation, and sensing in untethered microscale platforms such as micro-LEDs. The solution emphasizes miniaturization, efficient coupling through biological tissue, and biocompatible packaging.
-</div>
-
-<div class="carousel-container bio-carousel">
-  <div class="carousel-slide bio-slide">
-    <img src="/images/research/Biomedical/Tianlu Ma_uLEDs_20250311_01.jpg" alt="uLED Slide 1">
-    <img src="/images/research/Biomedical/Tianlu Ma_uLEDs_20250311_02.jpg" alt="uLED Slide 2">
-    <img src="/images/research/Biomedical/Tianlu Ma_uLEDs_20250311_03.jpg" alt="uLED Slide 3">
-    <img src="/images/research/Biomedical/Tianlu Ma_uLEDs_20250311_04.jpg" alt="uLED Slide 4">
+<h2 id="dynamic-wireless-charging">Model Predictive Control for Dynamic Wireless Charging</h2>
+<p>As a receiver moves along a transmitter array, the coupling changes from coil to coil. I developed a <strong>low-computational-burden model predictive controller</strong> for dynamic wireless charging and tested its response on a DSP-based platform. My subsequent work examined Tetris-shaped transmitting coils and the excitation of adjacent coils.</p>
+<figure class="research-gallery">
+  <div class="research-slides" tabindex="0" aria-label="Model predictive control for dynamic wireless charging">
+    <img src="/images/research/DWPT_MPC/Tianlu%20Ma_DWPT_MPC_20250311_01.jpg" alt="Model predictive control for dynamic wireless charging, slide 1 of 2" loading="lazy">
+    <img src="/images/research/DWPT_MPC/Tianlu%20Ma_DWPT_MPC_20250311_02.jpg" alt="Model predictive control for dynamic wireless charging, slide 2 of 2" loading="lazy">
   </div>
-  <button class="prev" onclick="moveBioSlide(-1)">&#10094;</button>
-  <button class="next" onclick="moveBioSlide(1)">&#10095;</button>
+  <figcaption><span>Model predictive control for dynamic wireless charging</span><span class="gallery-controls" hidden><button type="button" data-step="-1" aria-label="Previous slide">‹</button><span aria-live="polite">1 / 2</span><button type="button" data-step="1" aria-label="Next slide">›</button></span></figcaption>
+</figure>
+
+<h2 id="embedded-control">Mixed-Signal Hardware and Embedded Control</h2>
+<p>I designed and tested inverters, rectifiers, compensation networks, and sensing circuits for wireless power systems. I integrated high-voltage differential sensing, signal conditioning, ADCs and DACs, and high-speed comparators with real-time DSP control and hardware switching logic.</p>
+
+<h2 id="battery-modeling">Lithium Battery Modeling and Charger Simulation</h2>
+<p>I used pulse-discharge responses to identify parameters for a second-order RC battery model. I studied state-of-charge estimation using open-circuit voltage, ampere-hour integration, and a neural network. I also simulated a boost DC–DC charger with closed-loop current and voltage control for constant-current and constant-voltage charging.</p>
+<p class="academic-credit">Research figures © Tianlu Ma.</p>
 </div>
 
-<p style="text-align:right; font-size: 0.9em; color: gray; margin-top: 0.5em;">
-© Tianlu Ma. All rights reserved. Please do not reproduce without permission.
-</p>
-
-<style>
-.bio-carousel {
-  position: relative;
-  max-width: 90%;
-  margin: 1.5em auto;
-  overflow: hidden;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-}
-
-.bio-slide {
-  display: flex;
-  transition: transform 0.4s ease-in-out;
-}
-
-.bio-slide img {
-  min-width: 100%;
-  height: auto;
-  display: block;
-}
-
-.bio-carousel .prev, .bio-carousel .next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background-color: rgba(0,0,0,0.5);
-  color: white;
-  font-size: 1.8em;
-  border: none;
-  padding: 0.3em 0.6em;
-  cursor: pointer;
-  z-index: 10;
-}
-
-.bio-carousel .prev { left: 10px; }
-.bio-carousel .next { right: 10px; }
-</style>
-
-<script>
-let currentBioIndex = 0;
-const bioSlides = document.querySelectorAll('.bio-slide img');
-
-function showBioSlide(index) {
-  const slideContainer = document.querySelector('.bio-slide');
-  const totalSlides = bioSlides.length;
-  if (index >= totalSlides) currentBioIndex = 0;
-  else if (index < 0) currentBioIndex = totalSlides - 1;
-  else currentBioIndex = index;
-
-  slideContainer.style.transform = `translateX(-${currentBioIndex * 100}%)`;
-}
-
-function moveBioSlide(n) {
-  showBioSlide(currentBioIndex + n);
-}
-
-window.addEventListener('DOMContentLoaded', () => {
-  showBioSlide(currentBioIndex);
-});
-</script>
-
-## Outlook and Future Work
-
-<div align="justify">
-Our future research will focus on enhancing wireless power transfer technologies in the following key directions:
-</div>
-
-- Dynamic Wireless Power Transfer 
-- MHz WPT in Biomedical Application
-- AI Technology in WPT
-
+<script defer src="/assets/js/research-gallery.js"></script>
