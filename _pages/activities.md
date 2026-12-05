@@ -6,7 +6,20 @@ author_profile: true
 ---
 
 
-## Recent Activities
+## Editorial and peer-review service
+
+- **Lead Guest Editor**, *Electronics* (MDPI), since May 2026.
+- **Young Editorial Board Member**, *Wireless Power Transfer* (Maximum Academic Press), since March 2025.
+- **Reviewer** for IEEE journals including TPEL, TIE, TII, TTE, and JESTPE, since 2022.
+
+## Conference service
+
+- **August 2026** · Track Chair, IEEE International Zhejiang Power Electronics Conference (ZPEC).
+- **May 2026** · Special Session Chair, IEEE 9th International Electrical and Energy Conference (CIEEC).
+- **November 2025** · Tutorial, IEEE International Power Electronics and Application Symposium (PEAS).
+- **October 2025** · Special Session Chair at the International Conference of Electrical, Electronic, and Networked Energy Systems (EENES) and the International Conference on Wireless Power Transfer (ICWPT).
+
+## Activities and photos
 
 ### 2025.09.24 – 09.26: Participation in PCIM Asia 2025 (Shanghai, China)
 
