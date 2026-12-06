@@ -39,6 +39,22 @@
   .academic-citations li > :last-child { overflow-wrap: anywhere; }
   .academic-note, .academic-credit, figcaption { font-style: italic; }
 
+  .competition-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.25em;
+  }
+  .competition-list li {
+    display: grid;
+    grid-template-columns: 2.45em minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: .55em;
+    margin: 0 0 .55em;
+  }
+  .competition-list .record-number { text-align: right; }
+  .award-result { display: inline-block; max-width: 100%; }
+  .award-entry .record-date { float: right; padding-left: .8em; }
+
   figure { display: block; width: 100%; margin: 1.25em 0; }
   figcaption { margin: .4em 0 0; text-align: left; }
   .academic-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; }
@@ -59,6 +75,7 @@
   .academic-credit { text-align: right; }
 
   @media (max-width: 42em) {
+    .award-entry .record-date { display: block; float: none; padding-left: 0; }
     > p { text-align: left; }
     .academic-records li { grid-template-columns: 1fr; }
     .record-date { text-align: left; }

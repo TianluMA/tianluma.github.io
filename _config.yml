@@ -25,12 +25,12 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Profile.jpg"
+  avatar           : "tianlu-ma-portrait.jpg"
   name             : "Dr. Tianlu Ma"
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral Fellow in power electronics"
   location         : "Hong Kong"
-  employer         : "The Hong Kong Polytechnic University"
+  employer         :
   uri              : # URL
   email            : "tianlu.ma@my.cityu.edu.hk" 
 

@@ -7,34 +7,34 @@ author_profile: true
 
 <div class="academic-profile">
 <h2 id="competitions">🏆 Awards and Competitions</h2>
-<ul class="academic-records">
-  <li><span><span class="record-number">[C1]</span> 2026 IEEE International Zhejiang Power Electronics Conference — <strong>Best Paper Award</strong></span><em class="record-date">Aug. 2026</em></li>
-  <li><span><span class="record-number">[C2]</span> 2026 China Graduate Electronic Design Contest (Hong Kong Region) — <strong>Champion (team advisor)</strong></span><em class="record-date">July 2026</em></li>
-  <li><span><span class="record-number">[C3]</span> 2025 IET Young Professionals Exhibition and Competition — <strong>Champion</strong></span><em class="record-date">Nov. 2025</em></li>
-  <li><span><span class="record-number">[C4]</span> 2025 International Conference on Wireless Power Transfer (ICWPT 2025) — <strong>Best Paper Award</strong></span><em class="record-date">Oct. 2025</em></li>
-  <li><span><span class="record-number">[C5]</span> The 3rd China Postdoctoral Innovation and Entrepreneurship Competition — <strong>Silver Award</strong></span><em class="record-date">Oct. 2025</em></li>
-  <li><span><span class="record-number">[C6]</span> IEEE PELS Drs. Muhammad Harunur and Fatema Rashid Student Program Hardware Project Demonstrations at IEEE Energy Conversion Congress &amp; Expo (ECCE) — <strong>Third Place Award</strong></span><em class="record-date">Oct. 2025</em></li>
-  <li><span><span class="record-number">[C7]</span> Symposium on Power Electronics &amp; Electrical Drives (SPEED) 2025 — <strong>Outstanding Paper Award</strong></span><em class="record-date">Apr. 2025</em></li>
-  <li><span><span class="record-number">[C8]</span> China (Shenzhen) Innovation &amp; Entrepreneurship Competition 2024 — <strong>Third Prize</strong></span><em class="record-date">Oct. 2024</em></li>
-  <li><span><span class="record-number">[C9]</span> IET Young Professionals Exhibition and Competition 2024 — <strong>1st Runner Up</strong></span><em class="record-date">Jul. 2024</em></li>
-  <li><span><span class="record-number">[C10]</span> 49th International Exhibition of Inventions of Geneva — <strong>Gold Medal</strong></span><em class="record-date">Apr. 2024</em></li>
-  <li><span><span class="record-number">[C11]</span> IEEE PELS SSPEL-Asia 2024 — <strong>First Prize &amp; Best Presentation Award</strong></span><em class="record-date">Jan. 2024</em></li>
-  <li><span><span class="record-number">[C12]</span> Asia Exhibition of Innovations and Inventions (HK) — <strong>Gold Medal</strong></span><em class="record-date">Dec. 2023</em></li>
-  <li><span><span class="record-number">[C13]</span> IET Young Professionals Competition — <strong>Best Innovation Award &amp; 1st Runner Up</strong></span><em class="record-date">Oct. 2023</em></li>
-  <li><span><span class="record-number">[C14]</span> Huawei Embedded Elite Challenge NW Division — <strong>Second Prize</strong></span><em class="record-date">Dec. 2019</em></li>
-  <li><span><span class="record-number">[C15]</span> Youth Innovation Competition (Shaanxi Province) — <strong>First Prize</strong></span><em class="record-date">Sept. 2019</em></li>
-  <li><span><span class="record-number">[C16]</span> China Postgraduate Electronic Design Contest (NW) — <strong>Second Prize</strong></span><em class="record-date">Jul. 2019</em></li>
-  <li><span><span class="record-number">[C17]</span> Innovation &amp; Entrepreneurship Competition (GBA+TW) — <strong>First Prize</strong></span><em class="record-date">Oct. 2018</em></li>
-  <li><span><span class="record-number">[C18]</span> Person of the Year (13th Chinese Univ. Students) — <strong>Nomination Award</strong></span><em class="record-date">May. 2018</em></li>
-  <li><span><span class="record-number">[C19]</span> National Undergraduate Electronic Design Contest — <strong>First Prize</strong></span><em class="record-date">Dec. 2017</em></li>
-  <li><span><span class="record-number">[C20]</span> World Robot Contest (Fighting Robot) — <strong>First Prize</strong></span><em class="record-date">Nov. 2017</em></li>
-  <li><span><span class="record-number">[C21]</span> iCAN Innovation Contest (Jilin Division) — <strong>First Prize</strong></span><em class="record-date">Oct. 2017</em></li>
-  <li><span><span class="record-number">[C22]</span> Electronic Design Contest (Jilin Province) — <strong>First Prize</strong></span><em class="record-date">Aug. 2017</em></li>
-  <li><span><span class="record-number">[C23]</span> Robot Competition of Jilin University — <strong>First Prize</strong></span><em class="record-date">Jun. 2017</em></li>
-  <li><span><span class="record-number">[C24]</span> 8th Electronic Design Contest (JLU) — <strong>First Prize</strong></span><em class="record-date">Jun. 2017</em></li>
-  <li><span><span class="record-number">[C25]</span> 10th "Challenge Cup" Academic Competition (JLU) — <strong>First Prize</strong></span><em class="record-date">May. 2017</em></li>
-  <li><span><span class="record-number">[C26]</span> Interdisciplinary Contest in Modeling (ICM) — <strong>Honorable Mention</strong></span><em class="record-date">Apr. 2017</em></li>
-  <li><span><span class="record-number">[C27]</span> 7th Electronic Design Contest (JLU) — <strong>First Prize</strong></span><em class="record-date">May. 2016</em></li>
+<ul class="competition-list">
+  <li><span class="record-number">[C1]</span><div class="award-entry"><span>2026 IEEE International Zhejiang Power Electronics Conference — <span class="award-result"><strong>Best Paper Award</strong></span></span><em class="record-date">Aug. 2026</em></div></li>
+  <li><span class="record-number">[C2]</span><div class="award-entry"><span>2026 China Graduate Electronic Design Contest (Hong Kong Region) — <span class="award-result">Champion (team advisor)</span></span><em class="record-date">July 2026</em></div></li>
+  <li><span class="record-number">[C3]</span><div class="award-entry"><span>2025 IET Young Professionals Exhibition and Competition — <span class="award-result"><strong>Champion</strong></span></span><em class="record-date">Nov. 2025</em></div></li>
+  <li><span class="record-number">[C4]</span><div class="award-entry"><span>2025 International Conference on Wireless Power Transfer (ICWPT 2025) — <span class="award-result"><strong>Best Paper Award</strong></span></span><em class="record-date">Oct. 2025</em></div></li>
+  <li><span class="record-number">[C5]</span><div class="award-entry"><span>The 3rd China Postdoctoral Innovation and Entrepreneurship Competition — <span class="award-result"><strong>Silver Award</strong></span></span><em class="record-date">Oct. 2025</em></div></li>
+  <li><span class="record-number">[C6]</span><div class="award-entry"><span>IEEE PELS Drs. Muhammad Harunur and Fatema Rashid Student Program Hardware Project Demonstrations at IEEE Energy Conversion Congress &amp; Expo (ECCE) — <span class="award-result">Third Place Award</span></span><em class="record-date">Oct. 2025</em></div></li>
+  <li><span class="record-number">[C7]</span><div class="award-entry"><span>Symposium on Power Electronics &amp; Electrical Drives (SPEED) 2025 — <span class="award-result">Outstanding Paper Award</span></span><em class="record-date">Apr. 2025</em></div></li>
+  <li><span class="record-number">[C8]</span><div class="award-entry"><span>China (Shenzhen) Innovation &amp; Entrepreneurship Competition 2024 — <span class="award-result">Third Prize</span></span><em class="record-date">Oct. 2024</em></div></li>
+  <li><span class="record-number">[C9]</span><div class="award-entry"><span>IET Young Professionals Exhibition and Competition 2024 — <span class="award-result">1st Runner Up</span></span><em class="record-date">Jul. 2024</em></div></li>
+  <li><span class="record-number">[C10]</span><div class="award-entry"><span>49th International Exhibition of Inventions of Geneva — <span class="award-result"><strong>Gold Medal</strong></span></span><em class="record-date">Apr. 2024</em></div></li>
+  <li><span class="record-number">[C11]</span><div class="award-entry"><span>IEEE PELS SSPEL-Asia 2024 — <span class="award-result"><strong>First Prize &amp; Best Presentation Award</strong></span></span><em class="record-date">Jan. 2024</em></div></li>
+  <li><span class="record-number">[C12]</span><div class="award-entry"><span>Asia Exhibition of Innovations and Inventions (HK) — <span class="award-result">Gold Medal</span></span><em class="record-date">Dec. 2023</em></div></li>
+  <li><span class="record-number">[C13]</span><div class="award-entry"><span>IET Young Professionals Competition — <span class="award-result">Best Innovation Award &amp; 1st Runner Up</span></span><em class="record-date">Oct. 2023</em></div></li>
+  <li><span class="record-number">[C14]</span><div class="award-entry"><span>Huawei Embedded Elite Challenge NW Division — <span class="award-result">Second Prize</span></span><em class="record-date">Dec. 2019</em></div></li>
+  <li><span class="record-number">[C15]</span><div class="award-entry"><span>Youth Innovation Competition (Shaanxi Province) — <span class="award-result">First Prize</span></span><em class="record-date">Sept. 2019</em></div></li>
+  <li><span class="record-number">[C16]</span><div class="award-entry"><span>China Postgraduate Electronic Design Contest (NW) — <span class="award-result">Second Prize</span></span><em class="record-date">Jul. 2019</em></div></li>
+  <li><span class="record-number">[C17]</span><div class="award-entry"><span>Innovation &amp; Entrepreneurship Competition (GBA+TW) — <span class="award-result">First Prize</span></span><em class="record-date">Oct. 2018</em></div></li>
+  <li><span class="record-number">[C18]</span><div class="award-entry"><span>Person of the Year (13th Chinese Univ. Students) — <span class="award-result">Nomination Award</span></span><em class="record-date">May. 2018</em></div></li>
+  <li><span class="record-number">[C19]</span><div class="award-entry"><span>National Undergraduate Electronic Design Contest — <span class="award-result"><strong>First Prize</strong></span></span><em class="record-date">Dec. 2017</em></div></li>
+  <li><span class="record-number">[C20]</span><div class="award-entry"><span>World Robot Contest (Fighting Robot) — <span class="award-result">First Prize</span></span><em class="record-date">Nov. 2017</em></div></li>
+  <li><span class="record-number">[C21]</span><div class="award-entry"><span>iCAN Innovation Contest (Jilin Division) — <span class="award-result">First Prize</span></span><em class="record-date">Oct. 2017</em></div></li>
+  <li><span class="record-number">[C22]</span><div class="award-entry"><span>Electronic Design Contest (Jilin Province) — <span class="award-result">First Prize</span></span><em class="record-date">Aug. 2017</em></div></li>
+  <li><span class="record-number">[C23]</span><div class="award-entry"><span>Robot Competition of Jilin University — <span class="award-result">First Prize</span></span><em class="record-date">Jun. 2017</em></div></li>
+  <li><span class="record-number">[C24]</span><div class="award-entry"><span>8th Electronic Design Contest (JLU) — <span class="award-result">First Prize</span></span><em class="record-date">Jun. 2017</em></div></li>
+  <li><span class="record-number">[C25]</span><div class="award-entry"><span>10th "Challenge Cup" Academic Competition (JLU) — <span class="award-result">First Prize</span></span><em class="record-date">May. 2017</em></div></li>
+  <li><span class="record-number">[C26]</span><div class="award-entry"><span>Interdisciplinary Contest in Modeling (ICM) — <span class="award-result">Honorable Mention</span></span><em class="record-date">Apr. 2017</em></div></li>
+  <li><span class="record-number">[C27]</span><div class="award-entry"><span>7th Electronic Design Contest (JLU) — <span class="award-result">First Prize</span></span><em class="record-date">May. 2016</em></div></li>
 </ul>
 
 <h2 id="honors">🎖️ Honors</h2>
