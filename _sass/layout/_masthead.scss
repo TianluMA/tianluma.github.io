@@ -65,3 +65,26 @@
     font-weight: 700;
   }
 }
+
+.greedy-nav .masthead__brand {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .125rem 0;
+  white-space: nowrap;
+}
+
+.masthead__logo {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+html[data-theme="dark"] .masthead__logo {
+  filter: brightness(1.7) saturate(.85);
+}
+
+@media (max-width: 25em) {
+  .masthead__menu-item--lg { padding-right: 0; }
+  .greedy-nav .masthead__brand { margin-right: 0; }
+  .greedy-nav #theme-toggle a { margin-left: .5rem; }
+}
